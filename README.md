@@ -1,5 +1,7 @@
 # Démo — conteneurisation d'une application MVC sur Azure
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Une application MVC factice derrière Traefik, avec Prometheus, Grafana,
 cAdvisor et node_exporter pour l'observabilité. L'infrastructure (VM, réseau,
 IP publique) est décrite en Terraform, et GitHub Actions la déploie à chaque
